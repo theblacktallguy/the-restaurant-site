@@ -1,0 +1,168 @@
+.contact-grid-wrapper{
+    width: 1000px;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-gap: 100px;
+}
+
+.company-metadata-sidebar-wrapper .logo img{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.company-metadata-sidebar-wrapper .company-details-wrapper{
+    font-family: "Ubuntu Condensed", "Sans-serif";
+    font-weight: 900;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    font-size: 1.25em;
+}
+
+.company-metadata-sidebar-wrapper .company-details-wrapper i{
+    color: #cea135;
+}
+
+
+/* Form-styles */
+
+.form > .form-group{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.form input{
+    font-size: 1.5rem;
+    font-family: inherit;
+    color: inherit;
+    padding: 1.5rem 2rem;
+    border-radius: 2px;
+    border: none;
+    border-bottom: 3px solid  #11122b;
+    width: 100%;
+    display: block;
+    transition: all 0.5s;
+}
+
+
+
+
+.form input:focus {
+    outline: none;
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.2);
+    border-bottom: 3px solid #cea135;
+}
+
+.form textarea:focus {
+    outline: none;
+    box-shadow: 0 2rem 2rem rgba(0, 0, 0, 0.2);
+    border: 3px solid #cea135;
+}
+
+
+
+
+.form textarea{
+    width: 100%;
+    font-size: 1.5rem;
+    margin-top: 20px;
+    padding: 1.5rem 2rem;
+    height: 300px;
+    border: 3px solid #11122b;
+    border-radius: 3px;display: block;
+    transition: all 0.5s;
+    font-family: inherit;
+    color: inherit;
+}
+
+.form input::-webkit-input-placeholder, .form textarea::-webkit-input-placeholder{
+    color: #11122b;
+}
+
+.form input:focus::-webkit-input-placeholder, .form textarea:focus::-webkit-input-placeholder{
+    color: transparent;
+}
+
+
+.form label{
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-left: 2rem;
+    margin-top: 0.7rem;
+    display: block;
+    transition: all 0.3s;
+    color: #cea135;
+    visibility: hidden;
+    opacity: 0;
+}
+
+
+
+.form input:focus + label{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(1rem);
+}
+
+.form textarea:focus + label{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(1rem);
+}
+
+/* Button-Styles */
+
+button{
+    display: block;
+    margin: 20px auto;
+    width: 100px;
+    padding: 10px 25px;
+    background: linear-gradient(45deg, #cea135);
+    color: #11122b;
+    border: 1px solid #cea135;
+    border-radius: 5px;
+    font-size: 1.25em;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+    
+/* Hover scale effect */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0, 123, 255, 0.3);
+}
+    
+/* Ripple animation */
+button::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    transition: width 0.4s ease, height 0.4s ease;
+}
+
+button:active{
+    box-shadow: 5px 5px 30px rgba(0, 0, 0, 0.4);
+}
+
+
+button:active::after {
+    width: 300px;
+    height: 300px;
+    left: 50%;
+    top: 50%;
+}
+    
+.spacer10 {
+    height: 10px;
+    width: 100%;
+}
